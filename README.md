@@ -4,6 +4,12 @@
 
 ## 关于本仓库（衍生版声明）
 
+
+<img width="117" height="465" alt="ok" src="https://github.com/user-attachments/assets/9705b7a4-d867-49e8-9f43-e8a45a6c3a5f" />
+
+
+
+
 本仓库是基于 [HD838A/remote-mic-app（无线麦 SayAll）](https://github.com/HD838A/remote-mic-app) 的**个人衍生分支**，专门用于支持**初代小米蓝牙语音遥控器（Dialog DA14580 平台，HID 厂商 0x2717 / 产品 0x32B2）**。
 
 感谢原作者 HD838A 提供的全部开源代码、构建/打包/测试体系与文档，本分支才得以在较短时间内完成机型适配。主要改动包括：
