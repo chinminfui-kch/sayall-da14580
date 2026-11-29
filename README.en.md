@@ -8,6 +8,8 @@
 <img width="234" height="931" alt="ok" src="https://github.com/user-attachments/assets/9705b7a4-d867-49e8-9f43-e8a45a6c3a5f" />
 
 
+
+
 This repository is a **personal fork** of [HD838A/remote-mic-app (SayAll)](https://github.com/HD838A/remote-mic-app), focused on the **1st-generation Xiaomi Bluetooth voice remote (Dialog DA14580 platform, HID vendor 0x2717 / product 0x32B2)**.
 
 Credit goes to the original author HD838A for the entire codebase, the build/packaging/test infrastructure, and the documentation. Main changes in this fork:
