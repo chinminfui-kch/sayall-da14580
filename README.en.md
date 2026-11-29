@@ -5,7 +5,7 @@
 ## About This Repository (Fork Notice)
 
 
-<img width="234" height="931" alt="ok" src="https://github.com/user-attachments/assets/9705b7a4-d867-49e8-9f43-e8a45a6c3a5f" />
+<img width="117" height="465" alt="ok" src="https://github.com/user-attachments/assets/9705b7a4-d867-49e8-9f43-e8a45a6c3a5f" />
 
 
 
